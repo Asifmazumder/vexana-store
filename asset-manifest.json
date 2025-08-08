@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/vexana-store/static/css/main.93b23d1e.css",
-    "main.js": "/vexana-store/static/js/main.6537d420.js",
+    "main.css": "/vexana-store/static/css/main.cdc54903.css",
+    "main.js": "/vexana-store/static/js/main.7d65bdea.js",
     "static/js/453.226a1b45.chunk.js": "/vexana-store/static/js/453.226a1b45.chunk.js",
     "index.html": "/vexana-store/index.html",
-    "main.93b23d1e.css.map": "/vexana-store/static/css/main.93b23d1e.css.map",
-    "main.6537d420.js.map": "/vexana-store/static/js/main.6537d420.js.map",
+    "main.cdc54903.css.map": "/vexana-store/static/css/main.cdc54903.css.map",
+    "main.7d65bdea.js.map": "/vexana-store/static/js/main.7d65bdea.js.map",
     "453.226a1b45.chunk.js.map": "/vexana-store/static/js/453.226a1b45.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.93b23d1e.css",
-    "static/js/main.6537d420.js"
+    "static/css/main.cdc54903.css",
+    "static/js/main.7d65bdea.js"
   ]
 }
